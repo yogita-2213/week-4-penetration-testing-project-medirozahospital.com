@@ -87,5 +87,5 @@ PDF 2:-
 ## Step 3:
 View PDF File
 PDF 1:
-![image alt](
+![image alt](https://github.com/yogita-2213/week-4-penetration-testing-project-medirozahospital.com/blob/4a809ba5a5a77da35128701b6e6113c84d5482af/Screenshot%202026-11-30%20131239.png)
 
