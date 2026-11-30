@@ -73,7 +73,7 @@ This project is intended for educational and cybersecurity learning purposes. Al
 
 ## Step 1:
 Gain Initial Access of Target
-![image alt](https://github.com/yogita-2213/week-4-penetration-testing-project-medirozahospital.com/blob/710a9d770f3054a49c12b161a2f169b63e487426/Screenshot%202026-11-30%20130522.png)
+![image alt](https://github.com/yogita-2213/week-4-penetration-testing-project-medirozahospital.com/blob/e5486d70717ce73871646db6ffe3570623d48f31/Screenshot%202026-11-30%20131409.png)
 
 
 ## Step 2:
@@ -82,5 +82,10 @@ PDF 1:-
 ![image alt](https://github.com/yogita-2213/week-4-penetration-testing-project-medirozahospital.com/blob/7c30797305bda967b566baab5bc46284251536cc/Screenshot%202026-11-30%20131649.png)
 
 PDF 2:-
-1[image alt](https://github.com/yogita-2213/week-4-penetration-testing-project-medirozahospital.com/blob/7c30797305bda967b566baab5bc46284251536cc/Screenshot%202026-11-30%20131649.png)
+![image alt](https://github.com/yogita-2213/week-4-penetration-testing-project-medirozahospital.com/blob/7c30797305bda967b566baab5bc46284251536cc/Screenshot%202026-11-30%20131649.png)
+
+## Step 3:
+View PDF File
+PDF 1:
+![image alt](
 
