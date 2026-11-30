@@ -79,8 +79,8 @@ Gain Initial Access of Target
 ## Step 2:
 Crack the Encryption for all PDF file and find password
 PDF 1:-
-![image alt](https://github.com/yogita-2213/week-4-penetration-testing-project-medirozahospital.com/blob/71c93e64f7fbbd51a0c8f342995f359cf4406470/Screenshot%202026-11-30%20131409.png)
+![image alt](https://github.com/yogita-2213/week-4-penetration-testing-project-medirozahospital.com/blob/7c30797305bda967b566baab5bc46284251536cc/Screenshot%202026-11-30%20131649.png)
 
 PDF 2:-
-1[image alt](
+1[image alt](https://github.com/yogita-2213/week-4-penetration-testing-project-medirozahospital.com/blob/7c30797305bda967b566baab5bc46284251536cc/Screenshot%202026-11-30%20131649.png)
 
