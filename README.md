@@ -89,3 +89,132 @@ View PDF File
 PDF 1:
 ![image alt](https://github.com/yogita-2213/week-4-penetration-testing-project-medirozahospital.com/blob/4a809ba5a5a77da35128701b6e6113c84d5482af/Screenshot%202026-11-30%20131239.png)
 
+PDF 2:
+![image alt](https://github.com/yogita-2213/week-4-penetration-testing-project-medirozahospital.com/blob/38248c0f397fb07de84f6ee1f77a208ca008e566/Screenshot%202026-11-30%20171548.png)
+
+## Salary Of all hospital employees
+
+## Hospital Employee Salary Summary
+
+Based on the Mediroza General Hospital database backup (2019).
+
+### Salary Statistics
+
+| Description | Details |
+|---|---:|
+| Total Employees | 30 |
+| Highest Monthly Salary | R160,000 – Dr. Johan van der Merwe |
+| Lowest Monthly Salary | R19,000 – Linda Fourie |
+| Total Monthly Salary Expenditure | R1,994,000 |
+| Total Annual Salary Expenditure | R23,928,000 |
+| Average Monthly Salary | R66,466.67 |
+
+### Key Findings
+
+- The hospital employs a total of **30 employees**.
+- The highest-paid employee is **Dr. Johan van der Merwe**, earning R160,000 per month.
+- The lowest-paid employee is **Linda Fourie**, earning R19,000 per month.
+- The hospital's total monthly salary expenditure is **R1,994,000**.
+- The hospital's total annual salary expenditure is **R23,928,000**.
+
+### Notes
+
+- All salary amounts are in South African Rand (ZAR).
+- Salary information is based on the database backup dated 27 August 2019.
+- Annual salary expenditure is calculated using 12 months.
+
+
+## Hospital Shareholder Summary
+
+Based on the Mediroza General Hospital database backup (2019).
+
+### Shareholder Statistics
+
+| Description | Details |
+|---|---:|
+| Total Shareholders | 10 |
+| Total Shares Held | 1,000,000 |
+| Total Shareholding | 100% |
+| Ordinary Shareholders | 8 |
+| Preferential Shareholders | 2 |
+
+### Key Findings
+
+- The hospital has a total of **10 shareholders**.
+- The total number of shares held is **1,000,000**.
+- The shareholders collectively own **100% of the hospital**.
+- There are **8 ordinary shareholders**.
+- There are **2 preferential shareholders**.
+
+### Notes
+
+- Shareholding percentages are based on the database records.
+- All shareholding information is taken from the database backup dated 27 August 2019.
+
+
+## final Milestone 
+
+Please update my existing GitHub repository's `README.md` file by adding a new section titled **Vulnerability Assessment**.
+
+### Requirements
+
+1. Add the section heading:
+   `## Vulnerability Assessment`
+
+2. Create a professional, GitHub-compatible Markdown table with these columns:
+   - #
+   - Vulnerability
+   - Location
+   - Risk
+
+3. Include all 7 vulnerabilities exactly as listed below. Do not change any vulnerability names, file paths, numbering, or risk levels.
+
+### Vulnerability Assessment Data
+
+| # | Vulnerability | Location | Risk |
+|---|---|---|---|
+| 1 | Username enumeration on login page | `patient/login.php` | Medium |
+| 2 | SQL injection login bypass | `patient/login.php` | Critical |
+| 3 | Encrypted PDFs accessible after login bypass | `patient/reports/` | High |
+| 4 | Weak PDF passwords crackable with a wordlist | `patient_report_*.pdf` | High |
+| 5 | Sensitive metadata left in patient PDF files | `patient_report_3.pdf` | Medium |
+| 6 | Forgotten backup folder with directory listing enabled | `old/` | Critical |
+| 7 | Confidential staff salaries and shareholder data in plain text | `old/mediroza_db_backup_2019.sql` | Critical |
+
+### Risk Badge Formatting
+
+Use GitHub-compatible Shields.io badges in the Risk column:
+
+- Critical: Red badge (`Critical`, red)
+- High: Orange badge (`High`, orange)
+- Medium: Blue badge (`Medium`, blue)
+
+Use these badge formats:
+
+- Critical: `![Critical](https://img.shields.io/badge/Critical-red)`
+- High: `![High](https://img.shields.io/badge/High-orange)`
+- Medium: `![Medium](https://img.shields.io/badge/Medium-blue)`
+
+### Important Instructions
+
+- Preserve all existing README.md content.
+- Do not delete, replace, or overwrite existing sections.
+- Add the Vulnerability Assessment section in an appropriate location, preferably after the existing project description or security findings.
+- Keep all file paths inside inline Markdown code formatting.
+- Maintain clean spacing and professional Markdown formatting.
+- Ensure the table renders correctly on GitHub.
+- Do not create duplicate vulnerability assessment sections.
+- Do not modify or delete any other repository files.
+- Do not change any existing project files or application code.
+
+### Final Verification
+
+After making the changes:
+
+1. Display the updated `README.md` content.
+2. Confirm that all 7 vulnerabilities are included.
+3. Confirm that all risk badges display correctly.
+4. List the files modified.
+5. Ensure that only `README.md` was modified.
+
+**Expected result:** A professional Vulnerability Assessment section integrated into my existing GitHub README.md without affecting any existing repository content.
