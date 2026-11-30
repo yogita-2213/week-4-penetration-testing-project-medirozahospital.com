@@ -73,4 +73,9 @@ This project is intended for educational and cybersecurity learning purposes. Al
 
 ## Step 1:
 Gain Initial Access of Target
+![image alt](https://github.com/yogita-2213/week-4-penetration-testing-project-medirozahospital.com/blob/710a9d770f3054a49c12b161a2f169b63e487426/Screenshot%202026-11-30%20130522.png)
+
+
+## Step 2:
+Crack the Encryption for all PDF file and find password
 ![image alt](
